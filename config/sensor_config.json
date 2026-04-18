@@ -1,0 +1,82 @@
+{
+  "defaults": {
+    "ranges": {
+      "iceThicknessCm": {
+        "min": 20,
+        "max": 45
+      },
+      "surfaceTemperatureC": {
+        "min": -15,
+        "max": 2
+      },
+      "snowAccumulationCm": {
+        "min": 0,
+        "max": 20
+      },
+      "externalTemperatureC": {
+        "min": -25,
+        "max": 5
+      }
+    },
+    "simulation": {
+      "sendIntervalSeconds": 10,
+      "jitterSeconds": 0
+    }
+  },
+  "locations": [
+    {
+      "deviceId": "device-dows-lake",
+      "location": "Dow's Lake",
+      "connectionEnvVar": "DEVICE_CONNECTION_STRING_DOWS_LAKE",
+      "startingValues": {
+        "iceThicknessCm": 34.5,
+        "surfaceTemperatureC": -8.8,
+        "snowAccumulationCm": 6.2,
+        "externalTemperatureC": -11.2
+      },
+      "variation": {
+        "temperatureBiasC": -1.2,
+        "surfaceOffsetC": -0.5,
+        "iceBiasCm": 1.4,
+        "snowBiasCm": 2.0,
+        "snowfallProbability": 0.18
+      }
+    },
+    {
+      "deviceId": "device-fifth-avenue",
+      "location": "Fifth Avenue",
+      "connectionEnvVar": "DEVICE_CONNECTION_STRING_FIFTH_AVENUE",
+      "startingValues": {
+        "iceThicknessCm": 31.8,
+        "surfaceTemperatureC": -7.3,
+        "snowAccumulationCm": 4.8,
+        "externalTemperatureC": -9.3
+      },
+      "variation": {
+        "temperatureBiasC": -0.3,
+        "surfaceOffsetC": -0.2,
+        "iceBiasCm": 0.2,
+        "snowBiasCm": 1.0,
+        "snowfallProbability": 0.14
+      }
+    },
+    {
+      "deviceId": "device-nac",
+      "location": "NAC",
+      "connectionEnvVar": "DEVICE_CONNECTION_STRING_NAC",
+      "startingValues": {
+        "iceThicknessCm": 29.4,
+        "surfaceTemperatureC": -5.9,
+        "snowAccumulationCm": 3.0,
+        "externalTemperatureC": -7.1
+      },
+      "variation": {
+        "temperatureBiasC": 0.7,
+        "surfaceOffsetC": 0.2,
+        "iceBiasCm": -1.0,
+        "snowBiasCm": 0.3,
+        "snowfallProbability": 0.11
+      }
+    }
+  ]
+}
